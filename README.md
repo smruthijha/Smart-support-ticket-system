@@ -23,6 +23,7 @@
 [Evaluation](#-model-evaluation) ·
 [Roadmap](#-roadmap)
 
+### 🚀 [Live Demo](https://smruthi-smart-support-ticket-system.streamlit.app/) &nbsp;|&nbsp; 📂 [Repository](https://github.com/smruthijha/Smart-support-ticket-system)
 </div>
 
 ---
@@ -230,8 +231,7 @@ The **Model Evaluation** page creates a stratified train/test split and reports:
 
 <div align="center">
 
-**Built with Python, scikit-learn and Streamlit** 💙
+**Built By smruthi using Python, scikit-learn and Streamlit** 💙
 
-*If you find this project useful, consider giving it a ⭐*
 
 </div>
