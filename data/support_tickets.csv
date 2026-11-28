@@ -1,0 +1,49 @@
+ticket_id,text,category
+T001,I cannot log in to my account because my password is not working,Account Access
+T002,I forgot my password and need to reset it,Account Access
+T003,My account is locked and I cannot sign in,Account Access
+T004,How do I change the email address on my profile,Account Access
+T005,I need help updating my username and profile details,Account Access
+T006,The password reset link is not arriving in my email,Account Access
+T007,My payment was declined even though my card is valid,Billing
+T008,I was charged twice for the same order,Billing
+T009,Please explain the extra amount on my invoice,Billing
+T010,I need a refund for my recent purchase,Billing
+T011,Where can I download my payment receipt,Billing
+T012,My subscription renewal payment failed,Billing
+T013,The application crashes every time I open it,Technical Support
+T014,The website is very slow and takes too long to load,Technical Support
+T015,I see an error message when uploading a document,Technical Support
+T016,The mobile app freezes after the latest update,Technical Support
+T017,I cannot connect to the website from my laptop,Technical Support
+T018,The dashboard is showing a blank screen,Technical Support
+T019,My order has not been delivered yet,Order and Delivery
+T020,How can I track my shipment,Order and Delivery
+T021,I received the wrong item in my package,Order and Delivery
+T022,Can I change my delivery address for an order,Order and Delivery
+T023,The package arrived damaged and I need assistance,Order and Delivery
+T024,Please tell me when my order will arrive,Order and Delivery
+T025,I want to speak to a customer service representative,General Enquiry
+T026,Where can I find the help centre,General Enquiry
+T027,I have a question about the services you provide,General Enquiry
+T028,How do I contact your support team,General Enquiry
+T029,Can you provide more information about your plans,General Enquiry
+T030,I need help understanding how this service works,General Enquiry
+T031,I think someone accessed my account without permission,Security
+T032,I received an alert about a suspicious login,Security
+T033,How do I enable two factor authentication,Security
+T034,I want to report a possible security issue,Security
+T035,Please help me secure my account after an unusual sign in,Security
+T036,I found an unfamiliar device in my active sessions,Security
+T037,My invoice total is incorrect and I need it checked,Billing
+T038,The checkout payment keeps failing,Billing
+T039,I cannot access my profile after changing my password,Account Access
+T040,The sign in page says my account does not exist,Account Access
+T041,The page displays a server error when I submit the form,Technical Support
+T042,The application is not responding when I click save,Technical Support
+T043,My delivery tracking has not updated for several days,Order and Delivery
+T044,The courier delivered my package to the wrong address,Order and Delivery
+T045,Can I get information about your business hours,General Enquiry
+T046,I would like to know how your membership works,General Enquiry
+T047,Someone is trying to access my account repeatedly,Security
+T048,I received a security verification code that I did not request,Security
